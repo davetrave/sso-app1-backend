@@ -1,0 +1,12 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AppSettings": {
+    "Token": "THIS_IS_A_SUPER_SECRET_KEY_FOR_LOCAL_TESTING"
+  },
+  "AllowedHosts": "*"
+}
