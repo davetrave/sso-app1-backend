@@ -1,0 +1,98 @@
+# .gitignore for .NET / Visual Studio / Rider / VS Code projects
+
+# Build Folders
+**/bin/
+**/obj/
+*/bin/
+*/obj/
+artifacts/
+publish/
+out/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider / ReSharper
+_ReSharper*/
+*.DotSettings.user
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+
+# NuGet
+*.nupkg
+# Packages folder can be ignored because of Package Restore
+**/packages/*
+!**/packages/build/
+!**/packages/repositories.config
+.nuget/
+
+# dotnet Core
+project.lock.json
+project.fragment.lock.json
+project.assets.json
+packages.lock.json
+
+# Publish output
+*.Publish.xml
+*.publishsettings
+publish/
+wwwroot/lib/
+node_modules/
+
+# Logs, databases, temp
+*.log
+*.csv
+*.cache
+*.sqlite
+*.db
+*.bak
+*.backup
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# User-specific files
+*.rsuser
+*.DotSettings
+*.userprefs
+
+# Secrets and credentials
+secrets.json
+*.usersecret
+.env
+.env.local
+
+# Generated files
+*.pyc
+*.class
+*.o
+*.so
+
+# MSBuild generated files
+*.dll
+*.exe
+*.pdb
+*.mdb
+
+# IIS / Azure / Docker artifacts
+.vscode/**/launch.json
+docker-compose.override.yml
+docker-compose.*.yml
+*.publishsettings
+
+# Others
+npm-debug.log
+yarn-error.log
+.idea/
+*.DS_Store
+
+# Keep the workspace file if you explicitly add it; otherwise ignore
+*.code-workspace
